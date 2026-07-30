@@ -15,7 +15,7 @@ export default function Home() {
           <div className="flex justify-center mb-6">
 
             <Image
-              src="/images/logo.jpeg"
+              src="/images/Logo.jpeg"
               alt="Deliciuss Frutilandia"
               width={220}
               height={220}
